@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data (don't push student CGPAs to a public repo!)
+result.csv
+Resmed___11_M_Internship__Responses__-_Form_Responses_1.csv
+*.csv
+!sample_form.csv          # keep this line if you want to commit a redacted sample
+
+# Generated output
+cgpa_verification.csv
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
